@@ -1,6 +1,6 @@
 Welcome to the ordenar-imagenes wiki!
 
-# EXIFTOOL
+# Requiere EXIFTOOL
 
 Para instalar exiftool:
 
