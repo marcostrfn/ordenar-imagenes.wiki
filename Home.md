@@ -1,6 +1,6 @@
 Welcome to the ordenar-imagenes wiki!
 
-# Requiere EXIFTOOL
+# Instalar EXIFTOOL
 
 Para instalar exiftool:
 
@@ -10,3 +10,8 @@ o descarga el [tarball](https://github.com/smarnach/pyexiftool/tarball/master)
 
 [https://smarnach.github.io/pyexiftool/](https://smarnach.github.io/pyexiftool/)
 
+# Instalar EXIFREAD
+
+https://pypi.python.org/pypi/ExifRead
+
+> $ pip install exifread
