@@ -15,3 +15,12 @@ o descarga el [tarball](https://github.com/smarnach/pyexiftool/tarball/master)
 https://pypi.python.org/pypi/ExifRead
 
 > $ pip install exifread
+O
+> $ python setup.py install
+
+# Instalar PYMONGO
+
+https://pypi.python.org/pypi/pymongo#downloads
+
+> $ python setup.py install
+
