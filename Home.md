@@ -16,7 +16,12 @@ http://api.mongodb.com/python/current/installation.html
 > $ python setup.py install
 
 
->>> for i in range(0,100):
+pip install winshell
+
+pip install pypiwin32
+
+
+> for i in range(0,100):
 ...   try:
 ...     print "{} {}".format(i,winshell.folder(i))
 ...   except:
@@ -67,5 +72,4 @@ http://api.mongodb.com/python/current/installation.html
 54 C:\Users\Public\Pictures
 55 C:\Users\Public\Videos
 56 C:\Windows\resources
-59 C:\Users\Acer\AppData\Local\Microsoft\Windows\Burn\Burn
-
+59 C:\Users\Acer\AppData\Local\Microsoft\Windows\Burn\Burnpip install 
