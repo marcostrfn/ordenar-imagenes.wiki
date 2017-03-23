@@ -6,6 +6,10 @@ Welcome to the ordenar-imagenes wiki!
 
 > sudo apt-get install python-opencv
 
+> para cv version 3.2.0
+http://www.pyimagesearch.com/2015/06/22/install-opencv-3-0-and-python-2-7-on-ubuntu/
+
+
 # Instalar EXIFREAD
 
 https://pypi.python.org/pypi/ExifRead
