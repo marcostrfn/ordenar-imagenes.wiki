@@ -1,6 +1,6 @@
 Welcome to the ordenar-imagenes wiki!
 
-Ubuntu 16.04
+# Ubuntu 16.04
 
 pip install numpy
 
@@ -22,12 +22,14 @@ http://api.mongodb.com/python/current/installation.html
 > $ python setup.py install
 
 
+# Otras
+
 pip install winshell
 
 pip install pypiwin32
 
 
-> for i in range(0,100):
+for i in range(0,100):
 ...   try:
 ...     print "{} {}".format(i,winshell.folder(i))
 ...   except:
