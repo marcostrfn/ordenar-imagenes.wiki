@@ -3,6 +3,7 @@ Welcome to the ordenar-imagenes wiki!
 Ubuntu 16.04
 
 pip install numpy
+
 sudo apt-get install python-opencv
 
 # Instalar EXIFREAD
