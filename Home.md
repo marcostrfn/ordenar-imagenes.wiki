@@ -1,5 +1,8 @@
 Welcome to the ordenar-imagenes wiki!
 
+pip install numpy
+
+
 # Instalar EXIFREAD
 
 https://pypi.python.org/pypi/ExifRead
