@@ -15,7 +15,9 @@ http://www.pyimagesearch.com/2015/06/22/install-opencv-3-0-and-python-2-7-on-ubu
 https://pypi.python.org/pypi/ExifRead
 
 > $ pip install exifread
+
 O
+
 > $ python setup.py install
 
 # Instalar PYMONGO
